@@ -1,6 +1,6 @@
 Unique contributions:
 - Bunq bank API integration to support euros
-- Semantic system to manage markets
+- Semantic system to manage markets (=> every asset ID is a database query)
 
 Points for consideration:
 - Right to be forgotten (e.g. the owner of an Airbnb posts a description that is racist, how can this be forgotten?)
