@@ -2,16 +2,24 @@ Unique contributions:
 - Bunq bank API integration to support euros
 - Semantic system to manage markets (=> every asset ID is a database query)
 
-Class <<Asset>>
-- Asset ID elements should be matched against the entire subset (e.g. placenames, see https://simplemaps.com/data/world-cities)
+Class \<\<Asset>>
+- Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
 - No amount, but digital/analog, number/unlimited
+- 
 
-Class <<Transaction>>
+Class \<\<Peer>>
+- Trademark (r) reference to corresponding entry in trademark/patent office system
+
+Class \<\<QueryMatcher>>
+- Matches queries (e.g. bid order for airbnb in Delft matches ask order for airbnb in South Holland)
+
+Class \<\<Transaction>>
 - 2 types of asset transfer: digital / analog
     - Digital: stream to stream (I give you a coin, you give me a coin, iterate; OR; I give you a coin, you give me part of the file, iterate)
     - Analog: pre-agreed oracle confirms the transaction
+- Price can be undefined, for example when a company offers a 3D printing service
 
-Class <<WatchlistManager>>
+Class \<\<WatchlistManager>>
 - Gives entities a notification when a matching ask/bid order is entered
 
 Points for consideration:
@@ -22,3 +30,7 @@ Points for consideration:
 
 Terminology things:
 - Differ between oracle vs guardian vs custodian vs escrow
+
+Questions:
+- How to handle anonymity
+- How to handle partial availability (Airbnb, ticket for tour guide)?
