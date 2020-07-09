@@ -4,13 +4,15 @@ Unique contributions:
 
 Class \<\<Asset>>
 - Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
-- No amount, but digital/analog, number/unlimited
+- Digital or analog?
+- Availability (limited, unlimited)
 
 Class \<\<TemplateManager>>
 - Provides interface to add and search through all Templates
 
 Class \<\<Template>>
-- Collection of (optional) field for items, including the expected format
+- Collection of (optional) fields for items, including the expected format, to be filled in once by the seller, that describe the item
+- Collection of (optional) fields for items, including the expected format, to be filled in by the buyer afterwards, that describe the review
 
 Class \<\<HostingService>>
 - Receives incoming product description requests and sends result
@@ -46,3 +48,4 @@ Questions:
 - How to handle anonymity
 - How to handle partial availability (Airbnb, ticket for tour guide)?
 - How to handle duplicates (voting/moderators?)
+- Types of matching (e.g. Uber, Airbnb, first-in-first-out, pro-rata, ...)
