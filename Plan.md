@@ -6,8 +6,17 @@ Class \<\<Asset>>
 - Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
 - No amount, but digital/analog, number/unlimited
 
-TemplateMatcher
-HostingCheck
+Class \<\<TemplateManager>>
+- Provides interface to add and search through all Templates
+
+Class \<\<Template>>
+- Collection of (optional) field for items, including the expected format
+
+Class \<\<HostingService>>
+- Receives incoming product description requests and sends result
+
+Class \<\<HostingCheckHelper>>
+- Checks at random intervals a hosting service and creates graphs showing its reliability
 
 Class \<\<Peer>>
 - Trademark (r) reference to corresponding entry in trademark/patent office system
