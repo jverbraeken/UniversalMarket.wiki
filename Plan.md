@@ -5,13 +5,15 @@ Unique contributions:
 Class \<\<Asset>>
 - Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
 - No amount, but digital/analog, number/unlimited
-- 
+
+TemplateMatcher
+HostingCheck
 
 Class \<\<Peer>>
 - Trademark (r) reference to corresponding entry in trademark/patent office system
 
 Class \<\<QueryMatcher>>
-- Matches queries (e.g. bid order for airbnb in Delft matches ask order for airbnb in South Holland)
+- Matches queries (e.g. bid order for Airbnb in Delft matches ask order for airbnb in South Holland)
 
 Class \<\<Transaction>>
 - 2 types of asset transfer: digital / analog
