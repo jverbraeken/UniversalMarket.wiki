@@ -36,3 +36,4 @@ Terminology things:
 Questions:
 - How to handle anonymity
 - How to handle partial availability (Airbnb, ticket for tour guide)?
+- How to handle duplicates (voting/moderators?)
