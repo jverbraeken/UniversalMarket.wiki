@@ -31,6 +31,21 @@ Class \<\<Transaction>>
     - Digital: stream to stream (I give you a coin, you give me a coin, iterate; OR; I give you a coin, you give me part of the file, iterate)
     - Analog: pre-agreed oracle confirms the transaction
 - Price can be undefined, for example when a company offers a 3D printing service
+- Escrow, custodian + agreement specification
+
+Class \<\<Escrow>>
+- Returns when deposit is received
+- Can be triggered to transfer money to seller
+- Get reviews
+
+Class \<\<Oracle>>
+- Can be inquired about events in the real-world
+- Can have a list of observers for push messages
+- Get reviews
+
+Class \<\<Custodian>>
+- Contact details?
+- Get reviews
 
 Class \<\<WatchlistManager>>
 - Gives entities a notification when a matching ask/bid order is entered
