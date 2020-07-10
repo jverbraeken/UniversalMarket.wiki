@@ -1,11 +1,9 @@
-Unique contributions:
-- Bunq bank API integration to support euros
-- Semantic system to manage markets (=> every asset ID is a database query)
-
 Class \<\<Asset>>
+- Part of the semantic web
 - Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
 - Digital or analog?
 - Availability (limited, unlimited)
+- Automatic or manual approval by seller
 
 Class \<\<TemplateManager>>
 - Provides interface to add and search through all Templates
@@ -31,7 +29,13 @@ Class \<\<Transaction>>
     - Digital: stream to stream (I give you a coin, you give me a coin, iterate; OR; I give you a coin, you give me part of the file, iterate)
     - Analog: pre-agreed oracle confirms the transaction
 - Price can be undefined, for example when a company offers a 3D printing service
+- Direct payment, payment in terms
+- Proxy bidding
 - Escrow, custodian + agreement specification
+- Age check, Know Your Customer, Anti-Money Laundering, Counter-Terrorism Financing?
+- Creditworthiness checks/bailiff details?
+- Should third party by notified after purchase (e.g. corporate share register)
+- General terms and conditions (e.g. cancellation, refund, sending product right anyway or is it a lottery, etc.)
 
 Class \<\<Escrow>>
 - Returns when deposit is received
@@ -39,7 +43,7 @@ Class \<\<Escrow>>
 - Get reviews
 
 Class \<\<Oracle>>
-- Can be inquired about events in the real-world
+- Can be inquired about events in the real-world, e.g. if payment is completed
 - Can have a list of observers for push messages
 - Get reviews
 
