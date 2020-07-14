@@ -1,3 +1,16 @@
+# Step 1
+Rewrite anydex-core code to use product IDs rather than coin identifiers
+
+# Step 2
+If trustchain is suitable for indexing and searching through 100m+ semantic entries AND average response time < 1s
+- Yes => develop functionality to return a list of all products matching the search query based on their relevance
+- No => develop complementary "Google" service that anyone can host (a Google for transactions)
+
+# Step 3
+If trustchain is suitable for storing massive quantities of data (e.g. videos) AND average response time < 1s
+- Yes => check for every ask/bid if the product ID exists in the trustchain
+- No => develop complementary "Wikipedia" service that anyone can host to store and send product information (a Wikipedia for transactions)
+
 Class \<\<Asset>>
 - Part of the semantic web
 - Asset ID elements should be matched against the entire subset (e.g. place names, see https://simplemaps.com/data/world-cities)
@@ -59,9 +72,6 @@ Points for consideration:
 - Censoring repugnant content/illegal goods (child pornography, sale of weapons, assassination services, slaves, etc.)
 - Quality control (CE marking)
 - Refund when seller is bankrupt
-
-Terminology things:
-- Differ between oracle vs guardian vs custodian vs escrow
 
 Questions:
 - How to handle anonymity
