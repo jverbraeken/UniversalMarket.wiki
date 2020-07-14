@@ -1,4 +1,5 @@
 TODO: Toogle / Tikipedia sounds stupid
+TODO: Think of a better name for this Github repository
 
 To prevent a proliferation of many distributed ledgers (one to replace airbnb, one to replace amazon, one to replace banks, one to replace uber, etc.), I will develop a **single universal distributed ledger**.
 
