@@ -4,12 +4,39 @@ Rewrite anydex-core code to use product IDs rather than coin identifiers
 # Step 2
 If trustchain is suitable for indexing and searching through 100m+ semantic entries AND average response time < 1s
 - Yes => develop functionality to return a list of all products matching the search query based on their relevance
-- No => develop complementary "Google" service that anyone can host (a Google for transactions)
+- No => develop complementary "Toogle" service that anyone can host (a Google for transactions)
 
 # Step 3
 If trustchain is suitable for storing massive quantities of data (e.g. videos) AND average response time < 1s
 - Yes => check for every ask/bid if the product ID exists in the trustchain
-- No => develop complementary "Wikipedia" service that anyone can host to store and send product information (a Wikipedia for transactions)
+- No => develop complementary "Tikipedia" service that anyone can host to store and send product information (a Wikipedia for transactions)
+
+# Step 4
+Develop custodian service
+- Only a really bare-bones interface: it can become really complex when dealing with payment period, paying in terms, lottery style, refunds, damage claims, etc.
+
+# Step 5
+Develop review system
+
+# Step 6
+Add item "Templates" to the Toogle service
+Add review "Templates" to the Toogle service
+Add general terms and conditions "Templates" to the Toogle service
+
+# Step 7
+Implement field for manual approval
+Implement field for "infinity" amount bids
+Implement field for "enable bidding" (/ minimum bid / tick size)
+Implement field for "price as quotation upon request"
+Implement field for "notify third party after purchase"
+
+# Step 8
+Evaluate options for age check, Know Your Customer (KYC), Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and creditworthiness checks
+
+# Step 9
+Implement a watchlist that notifies user when certain matching asks/bids are entered into the system (probably add to Toogle)
+
+
 
 Class \<\<Asset>>
 - Part of the semantic web
