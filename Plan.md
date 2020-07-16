@@ -16,6 +16,9 @@ If trustchain is suitable for storing massive quantities of data (e.g. videos) A
 - Yes => check for every ask/bid if the product URN exists in the trustchain
 - No => develop complementary "Tikipedia" service that anyone can host to store and send product information (a Wikipedia for transactions)
 
+## Extra step
+GUI for tweakers
+
 # Should-haves
 
 ## Step 4
