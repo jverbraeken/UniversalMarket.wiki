@@ -31,20 +31,20 @@ Develop custodian service
 - Only a really bare-bones interface: it can become really complex when dealing with payment period, paying in terms, lottery style, refunds, damage claims, etc.
 
 ## Step 6
-Develop review system for sellers (Toogle providers, Tikipedia providers, and custodians are also included under "Sellers")
-Develop review system for buyers
+- Develop review system for sellers (Toogle providers, Tikipedia providers, and custodians are also included under "Sellers")
+- Develop review system for buyers
 
 ## Step 7
-Add item "Templates" to the Toogle service
-Add review "Templates" to the Toogle service
-Add general terms and conditions "Templates" to the Toogle service
+- Add item "Templates" to the Toogle service
+- Add review "Templates" to the Toogle service
+- Add general terms and conditions "Templates" to the Toogle service
 
 ## Step 8
-Implement field for manual approval
-Implement field for "infinity" amount bids
-Implement field for "enable bidding" (/ minimum bid / tick size)
-Implement field for "price as quotation upon request"
-Implement field for "notify third party after purchase" (e.g. corporate share register)
+- Implement field for manual approval
+- Implement field for "infinity" amount bids
+- Implement field for "enable bidding" (/ minimum bid / tick size)
+- Implement field for "price as quotation upon request"
+- Implement field for "notify third party after purchase" (e.g. corporate share register)
 
 ## Step 9
 Evaluate options for age check, Know Your Customer (KYC), Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and creditworthiness checks
