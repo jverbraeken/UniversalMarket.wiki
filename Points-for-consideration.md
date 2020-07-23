@@ -6,3 +6,7 @@ Partly solved by Toogle
 TODO: research how this is done by current platforms such as amazon and airbnb
 ## Refund when seller is bankrupt
 Solved with custodians
+## Duplicate items
+Moderators?
+## Fake reviews
+Apart from a trivial "did the reviewer buy the item check" the best we can do is probably suspicious pattern detection?
